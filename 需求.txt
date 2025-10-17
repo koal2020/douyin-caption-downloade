@@ -1,0 +1,23 @@
+帮我搭建一个抖音视频提取的网站，他的功能如下：
+ 1.用户输入抖音视频分享的链接，通过第三方API的方式去提取文案以及a1改写后的文案 
+ 2.网站风格要求采用未来科幻风格 
+ 3.技术栈使用next.js响应式布局 
+ 
+ 抖音提取文案的api说明：
+
+ 请求的实例：
+ curl --location --request POST 'http://localhost:5678/webhook/109af245-d581-4025-8dca-e0eba33a9d7a' \
+--header 'User-Agent: Apifox/1.0.0 (https://apifox.com)' \
+--header 'Content-Type: application/json' \
+--header 'Accept: */*' \
+--header 'Host: localhost:5678' \
+--header 'Connection: keep-alive' \
+--data-raw '{
+    "share_text":"8.28 复制打开抖音，看看【火柴人心理课的作品】不回应就是保护自己最简单的方法# 不回应 # 心理... https://v.douyin.com/iHZVH10DAhY/ 03/19 B@t.Eu LJi:/ "
+}'
+
+响应的示例：
+{
+    "text": "不回应就是保护自己最简单的办法。对不喜欢的人、看不惯的人、笑话你的人和事，不回应、不纠缠、不共业。当你想要争辩的时候，记住这九个字，不回应、不纠缠、不共业，然后就闭嘴。",
+    "aitext": "不回应才是最高级的自我保护！面对讨厌的人 看不惯的事 嘲讽你的声音 记住九个字 不回应 不纠缠 不共业 想争辩时默念三遍 立刻闭嘴 这才是最聪明的活法 你学会了吗"
+}
